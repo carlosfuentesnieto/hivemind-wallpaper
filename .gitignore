@@ -1,0 +1,20 @@
+# ComfyUI - no subir modelos ni outputs (son GB)
+ComfyUI_windows_portable/
+models/
+output/
+__pycache__/
+*.pyc
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+
+# Entornos
+.env
+venv/
+.venv/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
